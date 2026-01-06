@@ -175,3 +175,5 @@ Some situations do call for extra code; we can cover exotic use cases or build y
 #### Crafted with ❤️ by [Saleor Commerce](https://saleor.io/)
 
 hello@saleor.io
+
+<!-- Devin verification test - this change can be reverted -->
